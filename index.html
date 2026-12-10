@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- para que la página se vea bien en cualquier dispositivo -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700&family=Lexend+Deca&display=swap" rel="stylesheet">
+  <title>Tarjetas de 3 columnas</title>
+
+  <!-- Pueden borrar estos estilos o llevarlos a su propia hoja de estilos -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+
+    main { 
+      justify-content: center;
+      margin-top: 6em;
+      display: flex;
+    }
+    section {
+      width: 300px;
+      padding: 3rem;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      width: 260px;
+      min-height: 440px;
+    }
+    #Sedanes { 
+      background-color: rgba(255, 145, 0, 0.932);
+      border-radius: 10px 0 0 10px;
+    }
+    #SUV { 
+      background-color: rgb(17, 87, 133); 
+      border-radius: 0;
+    }
+    #Lujo { 
+      background-color: rgb(8, 64, 68);
+      border-radius: 0 10px 10px 0; 
+    }
+    section a {
+      background-color: white;
+      color: #000;
+      text-decoration: none;
+      padding: 1rem 1rem;
+      border-radius: 30px;
+      display: inline-block;
+      margin-top: auto;
+      font-family: 'Lexend Deca', sans-serif;
+      font-size: 0.9rem;
+      align-self: start;
+    }
+    #sedanes-link{
+      color: rgb(255, 145, 0);
+    }
+    #suv-link{
+      color: rgb(17, 87, 133);
+    }
+    #lujo-link{
+      color: rgb(8, 64, 68);
+    }
+    h2 {
+      font-family: 'Big Shoulders Display', cursive;
+      text-transform: uppercase;
+      font-size: 3rem;
+      margin-top: 1rem;
+    }
+    p {
+      font-family: 'Lexend Deca', sans-serif;
+      font-size: 0.9rem;
+      margin-top: 1rem;
+      line-height: 2rem;
+    }
+    section img {
+      width: 64px;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section id="Sedanes">
+      <img src="./images/icon-sedans.svg" alt="Icono de sedanes">
+      <h2>Sedanes</h2>
+      <p>Elige un sedán por su precio asequible y su bajo consumo. Ideal para moverte por la ciudad o para tu próximo viaje por carretera.</p>
+      <a href="#" id="sedanes-link">Más información</a>
+    </section>
+
+    <section id="SUV">
+      <img src="./images/icon-suvs.svg" alt="Icono de SUV">
+      <h2>SUVS</h2>
+      <p>Escoge un SUV por su amplitud, su potencia y su versatilidad. Perfecto para tus próximas vacaciones en familia y para tus aventuras fuera de carretera.</p>
+      <a href="#" id="suv-link">Más información</a>
+    </section>
+
+    <section id="Lujo">
+      <img src="./images/icon-luxury.svg" alt="Icono de lujo">
+      <h2>Lujo</h2>
+      <p>Conduce las mejores marcas sin pagar precios desorbitados. Disfruta de la comodidad de un coche de lujo y llega con estilo.</p>
+      <a href="#" id="lujo-link">Más información</a>
+    </section>
+  </main>
+
+
+  <div class="attribution">
+    Reto basado en <a href="https://www.frontendmentor.io" target="_blank">Frontend Mentor</a>.
+    Hecho por <a href="#">Ayoze</a>.
+  </div>
+</body>
+</html>
