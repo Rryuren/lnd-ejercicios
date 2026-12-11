@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- para que la página se vea bien en cualquier dispositivo -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Tarjeta de estadísticas</title>
+
+  <!-- Pueden borrar estos estilos o llevarlos a su propia hoja de estilos -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    main {
+      display: flex;
+      flex-direction: row;
+    }
+    #info {
+      width: 50%;
+      padding: 2rem;
+      background-color: #1E213D;
+      color: white;
+    }
+    #image {
+      background-color: rgb(143, 32, 165);
+    }
+    section img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      mix-blend-mode: multiply;
+      opacity: 0.6;
+    }
+    
+  </style>
+</head>
+<body>
+  <main>
+  <section id="info">
+    <h1>Información que ayuda a que tu negocio crezca.</h1>
+    <p>Descubre las ventajas del análisis de datos y toma mejores decisiones sobre los ingresos, la experiencia de los clientes y la eficiencia general.</p>
+
+    <ul>
+      <li>10k+ empresas</li>
+      <li>314 plantillas</li>
+      <li>12M+ consultas</li>
+    </ul>
+  </section>
+  <section id="image">
+    <img src="./images/image-header-desktop.jpg" alt="Imagen de cabecera">
+  </section>
+  </main>
+  <div class="attribution">
+    Reto basado en <a href="https://www.frontendmentor.io" target="_blank">Frontend Mentor</a>.
+    Hecho por <a href="#">Tu nombre</a>.
+  </div>
+</body>
+</html>
